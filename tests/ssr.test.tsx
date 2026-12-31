@@ -10,6 +10,11 @@ jest.mock('react', () => {
 });
 
 describe('Static-Style-Extract.SSR', () => {
+  it('collects Button styles from the shared cssinjs cache', () => {
+    const css = extractStyle({ includes: ['Button'] });
+    expect(css).toContain('.ant-btn');
+  });
+
   it('should not produce unexpected warnings', () => {
     const allowedWarnings = [
       'Warning: [antd: List] The `List` component is deprecated. And will be removed in next major version.',
