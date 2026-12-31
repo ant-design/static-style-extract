@@ -36,6 +36,7 @@
   },
   "devDependencies": {
     "@adobe/css-tools": "^4.4.4",
+    "@ant-design/cssinjs": "~2.1.2",
     "@rc-component/father-plugin": "^1.0.0",
     "@testing-library/jest-dom": "^5.16.4",
     "@testing-library/react": "^13.0.0",
@@ -57,10 +58,10 @@
     "typescript": "^4.0.0"
   },
   "dependencies": {
-    "@ant-design/cssinjs": "^2.0.0",
     "@babel/runtime": "^7.18.3"
   },
   "peerDependencies": {
+    "@ant-design/cssinjs": "^2.0.0",
     "antd": ">=6.0.0",
     "react": ">=18.0.0",
     "react-dom": ">=18.0.0"

@@ -20,8 +20,11 @@ Provide a lib like `@ant-design/static-style-extract` to support generate static
 ## Install
 
 ```bash
-npm install @ant-design/static-style-extract
+# Example for antd 6.7.5
+npm install @ant-design/static-style-extract @ant-design/cssinjs@~2.1.2
 ```
+
+Install the same version of `@ant-design/cssinjs` that your version of `antd` uses. The extractor and components must share a single style cache. With pnpm, check `pnpm why @ant-design/cssinjs` if extracted styles are missing.
 
 ## Usage
 
